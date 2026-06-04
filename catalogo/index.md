@@ -223,8 +223,8 @@ fetch(URL)
       const categoria = col[1] || "";
       const foto = col[2]?.trim() || "";
       const descripcion = col[3] || "";
-      const precio = parseFloat((col[4] || "").replace(/[^0-9.]/g, "")) || 0;
-
+      const precio = parseFloat(col[4]) || 0;
+      
       if(nombre){
         html += `
           <div class="producto" data-categoria="${categoria}">
