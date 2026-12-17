@@ -5,7 +5,7 @@ permalink: /catalogo/
 classes: page-catalogo
 ---
 
-<h2>Insumos Imprescindibles</h2>
+<h2>Insumos Imprescindibles para Operar Excepcionalmente un Airbnb y generar UTILIDADES</h2>
 <div style="text-align:center; margin:20px 0;">
   <div style="text-align:center; margin:20px 0;">
   <button id="btnDescarga" class="boton">
