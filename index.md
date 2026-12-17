@@ -8,11 +8,15 @@ author_profile: true
 <img src="/assets/images/IMG_0381.jpeg" alt="Vista de nuestras propiedades" style="width:100%; max-width:1000px; border-radius:12px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); margin: 2rem auto; display: block;">
 
 <p style="text-align: justify;">
-  Cuidamos los detalles con pasión, para que te sientas como en tu propia casa. Desde nuestras propiedades, puedes descubrir y disfrutar la Ciudad de Guatemala, ya sea que vienes de paseo, de trabajo o por conveniencia. Nuestras propiedades están ubicadas accesibles y céntricas en diferentes sectores premium de la ciudad.
+  Somos Excepcionales en lo que hacemos, porque cuidamos los detalles de cada propiedad con pasión.  Logramos que los huéspedes se sientan como en su propia casa. En nuestras propiedades, el viajero puede descubrir y disfrutar de la Ciudad de Guatemala, ya sea que venga de paseo, de visita, de trabajo, por necesidades de salud o por conveniencia. Nuestras propiedades están ubicadas accesibles y céntricas en diferentes sectores de la ciudad.
 </p>
 
 <p style="text-align: justify;">
   No dudes en hacernos saber cómo podemos hacer de tu estancia con nosotros más placentera. Somos anfitriones apasionados por ayudarte a tener experiencias excepcionales para que tu visita sea inolvidable.
+</p>
+
+<p style="text-align: justify;">
+  ¿Deseas quedarte en una de nuestras propiedades excepcionales?  Consulta aquí nuestras propiedades disponibles y confirma disponibilidad.  Si necesitas asesoría, no dudes en contactarnos.  Con nosotros estas en buenas manos.
 </p>
 
 <div style="display: flex; justify-content: center; gap: 1rem; margin: 2rem 0;">
