@@ -1,6 +1,6 @@
 ---
 layout: home
-title: "Estás en buenas manos"
+title: "Insumos y Administracion de Airbnb Excepcionales"
 excerpt: "Estás en buenas manos, somos tu compañero de confianza en la Ciudad de Guatemala"
 author_profile: true
 ---
